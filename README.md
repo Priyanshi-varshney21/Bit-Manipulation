@@ -93,4 +93,11 @@ def singleNumber(nums):
             ans |= (1 << i)
 
     return ans
+
+# FIND RANGE XOR 
+def findRangeXOR(self, l, r):
+        ans=0
+        for i in range(l,r+1):
+            ans=ans^i
+        return ans
         
