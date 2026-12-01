@@ -94,6 +94,21 @@ def singleNumber(nums):
 
     return ans
 
+# SINGLE NUMBER 3
+def singleNumber(self, nums):
+        xor_all=0
+        for i in nums:
+            xor_all=xor_all^i
+        bit=xor_all & -xor_all
+        a=0
+        b=0
+        for i in nums:
+            if i & bit:
+                a^=i
+            else:
+                b^=i
+        return [a,b]
+
 # FIND RANGE XOR 
 def findRangeXOR(self, l, r):
         ans=0
